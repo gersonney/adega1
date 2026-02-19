@@ -1,0 +1,153 @@
+const products = [
+  {
+    id: 1,
+    name: 'Skol Lata 350ml',
+    price: 4.99,
+    category: 'cerveja',
+    image: 'imagens/skol.jpg',
+    badge: 'Popular',
+  },
+  {
+    id: 2,
+    name: 'Lokal Lata 350ml',
+    price: 3.99,
+    category: 'cerveja',
+    image: 'imagens/lokal350.jpg',
+    badge: 'Popular',
+  },
+  {
+    id: 3,
+    name: 'Pitú',
+    price: 15.0,
+    category: 'destilado',
+    image: 'imagens/pitu.jpeg',
+    badge: 'Popular',
+  } /*
+  {
+    id: 4,
+    name: 'Heineken Long Neck',
+    price: 7.9,
+    category: 'cerveja',
+    image: 'imagens/heineken.jpg',
+    badge: 'Premium',
+  },
+  {
+    id: 5,
+    name: 'Budweiser Lata 350ml',
+    price: 4.5,
+    category: 'cerveja',
+    image: 'imagens/budweiser.jpg',
+  },
+  {
+    id: 6,
+    name: 'Corona Extra 330ml',
+    price: 9.9,
+    category: 'cerveja',
+    image: 'imagens/corona.jpg',
+    badge: 'Importada',
+  },*/,
+  {
+    id: 7,
+    name: 'Coca-Cola 2L',
+    price: 13.99,
+    category: 'refrigerante',
+    image: 'imagens/cocacola-2l.jpg',
+    badge: 'Mais pedida',
+  },
+  {
+    id: 8,
+    name: 'Coca-Cola Lata 350ml',
+    price: 4.99,
+    category: 'refrigerante',
+    image: 'imagens/cocacola-lata.jpg',
+  } /*
+  {
+    id: 9,
+    name: 'Guaraná Antarctica 2L',
+    price: 7.9,
+    category: 'refrigerante',
+    image: 'imagens/guarana-2l.jpg',
+  },*/,
+  {
+    id: 10,
+    name: 'Fanta Laranja 2L',
+    price: 13.99,
+    category: 'refrigerante',
+    image: 'imagens/FantaLaranja2l.png',
+    badge: 'Popular',
+  },
+  {
+    id: 11,
+    name: 'Velho barreiro',
+    price: 30.0,
+    category: 'destilado',
+    image: 'imagens/velhobarreiro.jpeg',
+  } /*
+  {
+    id: 12,
+    name: 'Água Mineral 500ml',
+    price: 2.5,
+    category: 'agua',
+    image: 'imagens/agua-500ml.jpg',
+  },
+  {
+    id: 13,
+    name: 'Água c/ Gás 500ml',
+    price: 3.0,
+    category: 'agua',
+    image: 'imagens/agua-gas-500ml.jpg',
+  },
+  {
+    id: 14,
+    name: 'Água Mineral 1.5L',
+    price: 4.0,
+    category: 'agua',
+    image: 'imagens/agua-1-5l.jpg',
+  } 
+  {
+    id: 15,
+    name: 'Vodka Absolut 1L',
+    price: 89.9,
+    category: 'destilado',
+    image: 'imagens/vodka-absolut.jpg',
+    badge: 'Premium',
+  },
+  {
+    id: 16,
+    name: 'Whisky Red Label 1L',
+    price: 99.9,
+    category: 'destilado',
+    image: 'imagens/whisky-red-label.jpg',
+  }*/,
+  {
+    id: 17,
+    name: 'Run Montilla',
+    price: 33.99,
+    category: 'destilado',
+    image: 'imagens/run.png',
+    badge: 'Popular',
+  },
+  ,
+  ,
+  {
+    id: 18,
+    name: 'Cachaça 51 1L',
+    price: 14.0,
+    category: 'destilado',
+    image: 'imagens/cachaca-51.png',
+    badge: 'Popular',
+  },
+]
+
+const config = {
+  storeName: 'ADEGA IRMÃOS JG',
+  heroTitle: 'As Melhores Bebidas<br>Da Região',
+  heroSubtitle:
+    'Cervejas, refrigerantes, destilados e muito mais. Sempre com os melhores preços!',
+  footerText: 'Beba com moderação. Venda proibida para menores de 18 anos.',
+  openingHours: {
+    weekdays: { open: '09:00', close: '23:00' },
+    weekends: { open: '09:00', close: '22:00' },
+  },
+  closedMessage: 'Estamos fechados no momento. Voltamos amanhã às 08:00',
+}
