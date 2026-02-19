@@ -146,8 +146,8 @@ const config = {
     'Cervejas, refrigerantes, destilados e muito mais. Sempre com os melhores preços!',
   footerText: 'Beba com moderação. Venda proibida para menores de 18 anos.',
   openingHours: {
-    weekdays: { open: '09:00', close: '23:00' },
+    weekdays: { open: '09:00', close: '20:00' },
     weekends: { open: '09:00', close: '22:00' },
   },
-  closedMessage: 'Estamos fechados no momento. Voltamos amanhã às 08:00',
+  closedMessage: 'Estamos fechados no momento. Voltamos amanhã às 09:00',
 }
